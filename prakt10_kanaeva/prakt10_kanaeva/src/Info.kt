@@ -1,0 +1,4 @@
+interface Info
+{
+    fun printInfo()
+}
